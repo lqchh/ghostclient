@@ -1,0 +1,30 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.cobalt.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "client.MinecraftMixin",
+    "client.MouseHandlerMixin",
+    "multiplayer.ClientPacketListenerMixin",
+    "gui.CommandSuggestionsMixin",
+    "gui.FontMixin",
+    "gui.GuiMixin",
+    "gui.GuiRendererMixin",
+    "gui.HudAccessor",
+    "gui.HudMixin",
+    "gui.SplashManagerMixin",
+    "mojang.GpuDeviceAccessor"
+  ],
+  "mixins": [
+    "mojang.YggdrasilServicesKeyInfoMixin",
+    "network.ConnectionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
+

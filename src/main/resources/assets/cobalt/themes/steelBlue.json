@@ -1,0 +1,81 @@
+{
+  "name": "Steel Blue",
+  "backgroundPrimary": {
+    "red": 10,
+    "green": 10,
+    "blue": 11,
+    "alpha": 255
+  },
+  "backgroundSecondary": {
+    "red": 15,
+    "green": 15,
+    "blue": 16,
+    "alpha": 255
+  },
+  "border": {
+    "red": 34,
+    "green": 34,
+    "blue": 35,
+    "alpha": 255
+  },
+  "accentPrimary": {
+    "red": 70,
+    "green": 130,
+    "blue": 180,
+    "alpha": 255
+  },
+  "accentSecondary": {
+    "red": 96,
+    "green": 155,
+    "blue": 205,
+    "alpha": 255
+  },
+  "textPrimary": {
+    "red": 230,
+    "green": 230,
+    "blue": 230,
+    "alpha": 255
+  },
+  "textSecondary": {
+    "red": 179,
+    "green": 179,
+    "blue": 179,
+    "alpha": 255
+  },
+  "textMuted": {
+    "red": 122,
+    "green": 122,
+    "blue": 122,
+    "alpha": 255
+  },
+  "textDisabled": {
+    "red": 95,
+    "green": 95,
+    "blue": 95,
+    "alpha": 255
+  },
+  "success": {
+    "red": 63,
+    "green": 191,
+    "blue": 127,
+    "alpha": 255
+  },
+  "warning": {
+    "red": 230,
+    "green": 181,
+    "blue": 102,
+    "alpha": 255
+  },
+  "error": {
+    "red": 224,
+    "green": 90,
+    "blue": 90,
+    "alpha": 255
+  },
+  "info": {
+    "red": 93,
+    "green": 169,
+    "blue": 233,
+    "alpha": 255
+  }
+}
